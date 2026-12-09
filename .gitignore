@@ -1,0 +1,21 @@
+# Installed packages: npm install brings them back
+node_modules/
+bun.lock
+
+# Data the app writes while it runs (the *.seed.json files stay in Git)
+data/*.json
+!data/*.seed.json
+*.tmp
+
+# Secrets and local env files: never put these on GitHub
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
